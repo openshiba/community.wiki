@@ -9,3 +9,7 @@ Requirements for acceptance:
 - Be a member of the [Official Shib Discord](https://discord.gg/shibatoken) so we can make sure you're a legit real human and can add you to any dev chats.
 
 At least to start off we will likely be slow in approving requests, and will be picky about who gets more than read-only access to repos to protect the integrity of our projects. But anybody is welcome to contribute by submitting pull requests, editing the wiki, submitting and voting on ideas, etc.
+
+---
+
+If you want to get involved, head on over to the [sign up to help](Sign-Up-to-Help---Find-Help) and add your name to list of people available to help out.

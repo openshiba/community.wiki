@@ -2,7 +2,7 @@ Open Shiba is policed by its community. We welcome any and all people, projects 
 
 If you're **_really_** bad, we'll sick the Shib Army on you. So let's all play nice :)
 
-Have a read through the [Code of Conduct](CODE-OF-CONDUCT.md) for more info.
+Have a read through the [Code of Conduct](https://github.com/openshiba/community/blob/main/CODE-OF-CONDUCT.md) for more info.
 
 ---
 

@@ -5,4 +5,6 @@ There are just to many different creative fields out there that people excel at 
 - Game designers: We love to start building Shiba powered games, and could use game designers to help
 - Copywriters: We'd love some skilled copywriters to help raise our grammar game, and give our projects a unique and fun voice
 
+---
+
 If you want to get involved, head on over to the [sign up to help](Sign-Up-to-Help---Find-Help) and add your name to list of people available to help out.

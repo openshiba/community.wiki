@@ -8,7 +8,7 @@ While we are not "officially" sponsored or supported by the core Shiba Team. The
 [Shiba](https://www.shibatoken.com/) as a tool is young, and we as Open Shiba are even younger. As more projects come to life, we'll be looking for all types people to help out with any number of avenues. This is all very new and still being organized, but if you have an idea you want to want to get more involved, reach out to the #development channel in the [official discord](https://discord.gg/shibatoken), or head straight over to the [Submit a Project](Submit-a-Project).
 
 ### Developers & Technical Folks:
-If you have a project you need a home for, or want to help with existing open-source projects, we'd love to have you! Check out our [developer](https://github.com/openshiba/community/wiki/How-to-Help:-Developers) to see what's being worked on and learn how to help or submit a new project.
+If you have a project you need a home for, or want to help with existing open-source projects, we'd love to have you! Check out our [developer](How-to-Help:-Developers) page to see what's being worked on and learn how to help or submit a new project.
 
 ### Creatives:
 We all love pretty things, and we love the people who make things pretty even more! Help us look our best! And if it isn't intuitive and easy to use, nobody will use it. [Come Halp](How-to-Help:-Creatives)!

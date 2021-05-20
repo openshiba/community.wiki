@@ -1,0 +1,1 @@
+If you have an idea for a project, either that you want to make https://github.com/openshiba/projects, or that you just think is a cool idea, create a page for it and link it here!
